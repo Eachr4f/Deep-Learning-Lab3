@@ -1,0 +1,11 @@
+beautifulsoup4
+requests
+nltk
+qalsadi
+scikit-learn
+pandas
+numpy
+matplotlib
+torch
+transformers
+lxml
